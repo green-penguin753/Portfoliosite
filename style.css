@@ -26,7 +26,6 @@ html {
 }
 
 /* ===== ヘッダー ===== */
-/* 画面上部に固定する（高さ60px。ヒーローの margin-top と合わせる） */
 .site-header {
   position: fixed;
   top: 0;
@@ -40,7 +39,6 @@ html {
   backdrop-filter: blur(8px); /* 下を流れる内容を少しぼかす */
 }
 
-/* ロゴ（左）とメニュー（右）を横に並べる */
 .header-container {
   display: flex;
   align-items: center;
@@ -51,7 +49,6 @@ html {
   padding: 0 40px;
 }
 
-/* 葉のアイコン（左）と名前（右）を横に並べる */
 .header-logo {
   display: inline-flex;
   align-items: center;
@@ -81,7 +78,6 @@ html {
   transition: color 0.3s ease;
 }
 
-/* hover で文字を緑にし、下線を出す */
 .header-nav a:hover {
   color: var(--color-green);
   text-decoration: underline;
@@ -89,7 +85,7 @@ html {
   text-underline-offset: 6px;
 }
 
-/* ハンバーガーボタン：PC・タブレットでは表示しない */
+/* ハンバーガーボタン */
 .menu-btn {
   display: none;
 }
@@ -287,7 +283,6 @@ html {
     box-shadow 0.3s ease;
 }
 
-/* hover でカードを少し上に上げる */
 .project-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 22px rgba(63, 111, 45, 0.12);
@@ -329,7 +324,6 @@ html {
   color: var(--color-text-sub);
 }
 
-/* タグ（左）と矢印（右）を横に並べ、カードの下端にそろえる */
 .project-footer {
   display: flex;
   align-items: center;
@@ -364,16 +358,14 @@ html {
   transition: transform 0.3s ease;
 }
 
-/* リンク先が複数あるカード：タグを本文の下に置く */
 .project-tags--top {
   margin-top: 16px;
 }
 
-/* リンク先が複数あるカード：テキストリンクを縦に並べ、カードの下端にそろえる */
 .project-sublinks {
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* クリック範囲を文言の幅だけにする */
+  align-items: flex-start;
   gap: 10px;
   margin-top: auto;
   padding: 20px 24px 24px;
@@ -472,6 +464,7 @@ html {
   color: var(--color-text-sub);
 }
 
+/* ===== フッター ===== */
 .site-footer {
   padding: 48px 0 24px;
   font-family: 'Zen Maru Gothic', sans-serif;
@@ -505,7 +498,7 @@ html {
 }
 
 .footer-nav a {
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 500;
   color: var(--color-text);
   text-decoration: none;
@@ -516,18 +509,12 @@ html {
   color: var(--color-green);
 }
 
-/* コピーライト（左）とページトップへ（右） */
+/* 「ページトップへ」を右に寄せる */
 .footer-bottom {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-end;
   padding-top: 20px;
-}
-
-.footer-copyright {
-  font-size: 13px;
-  color: var(--color-text-sub);
 }
 
 .footer-pagetop {
@@ -551,14 +538,12 @@ html {
 
 /* ===== タブレット ===== */
 @media screen and (max-width: 900px) {
-  /* --- ヒーロー --- */
   .hero-wrapper {
     min-height: auto;
     align-items: flex-start;
     padding: 64px 0 300px;
   }
 
-  /* 画像を下側に配置 */
   .hero-bg {
     top: auto;
     height: 420px;
@@ -583,12 +568,10 @@ html {
     font-size: 16px;
   }
 
-  /* --- セクション共通・Skills --- */
   .section {
     padding: 56px 0;
   }
 
-  /* 見出しと説明文を縦に並べ、区切り線を消す */
   .section-header {
     flex-direction: column;
     align-items: flex-start;
@@ -604,13 +587,10 @@ html {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* --- Projects --- */
   .projects-list {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* --- About Me --- */
-  /* 2カラムを縦に並べ、区切り線を縦線から横線に変える */
   .about-content {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -623,8 +603,6 @@ html {
     border-top: 1px solid var(--color-border);
   }
 
-  /* --- フッター --- */
-  /* 名前とメッセージの下にメニューを並べる */
   .footer-top {
     flex-direction: column;
     gap: 24px;
@@ -633,7 +611,6 @@ html {
 
 /* ===== スマホ ===== */
 @media screen and (max-width: 500px) {
-  /* --- ヘッダー --- */
   .header-container {
     padding: 0 24px;
   }
@@ -642,16 +619,16 @@ html {
     font-size: 18px;
   }
 
-  /* ハンバーガーボタン：3本線を縦に並べる */
+  /* ハンバーガーボタン */
   .menu-btn {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 5px;
-    width: 44px; /* 指で押しやすい大きさにする */
+    width: 44px;
     height: 44px;
-    margin-right: -10px; /* 線の位置を右端の余白にそろえる */
+    margin-right: -10px;
     padding: 0;
     border: none;
     background: none;
@@ -691,7 +668,7 @@ html {
     width: 100%;
     flex-direction: column;
     gap: 0;
-    background-color: var(--color-green-pale); /* フッター・タグと同じ薄い緑 */
+    background-color: var(--color-green-pale);
     border-bottom: 1px solid var(--color-border);
     box-shadow: 0 10px 22px rgba(63, 111, 45, 0.12);
   }
@@ -700,14 +677,13 @@ html {
     display: flex;
   }
 
-  /* 各項目の区切りは白い線にする（薄い緑の上でも見えるように） */
+  /* 各項目の区切りは白い線にする */
   .header-nav a {
     padding: 16px 24px;
     font-size: 16px;
     border-top: 1px solid var(--color-white);
   }
 
-  /* --- ヒーロー --- */
   .hero-wrapper {
     padding: 48px 0 240px;
   }
@@ -748,7 +724,6 @@ html {
     font-size: 15px;
   }
 
-  /* --- セクション共通・Skills --- */
   .section {
     padding: 48px 0;
   }
@@ -765,13 +740,10 @@ html {
     grid-template-columns: 1fr;
   }
 
-  /* --- Projects --- */
   .projects-list {
     grid-template-columns: 1fr;
   }
 
-  /* --- About Me --- */
-  /* イラストを上、名前と紹介文を下に並べる */
   .about-profile {
     flex-direction: column;
     align-items: center;
@@ -783,7 +755,6 @@ html {
     height: 160px;
   }
 
-  /* --- フッター --- */
   .site-footer {
     padding: 40px 0 20px;
   }
