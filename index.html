@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ぐりぺん|ポートフォリオ</title>
+    <link rel="icon" href="images/leaf.svg" type="image/svg+xml" />
     <meta
       name="description"
       content="ぐりぺんのポートフォリオサイトです。制作実績や技術スタックをご紹介します。"
@@ -19,6 +20,34 @@
     <script src="index.js" defer></script>
   </head>
   <body>
+    <header class="site-header">
+      <div class="header-container">
+        <a class="header-logo" href="#TOP">
+          <img class="header-logo-icon" src="images/leaf.svg" alt="" />
+          ぐりぺん
+        </a>
+
+        <nav class="header-nav" id="header-nav" aria-label="メインメニュー">
+          <a href="#SKILLS">Skills</a>
+          <a href="#PROJECTS">Projects</a>
+          <a href="#ABOUT">About</a>
+        </nav>
+
+        <!-- ハンバーガーボタン -->
+        <button
+          class="menu-btn"
+          type="button"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="header-nav"
+        >
+          <span class="menu-btn-line"></span>
+          <span class="menu-btn-line"></span>
+          <span class="menu-btn-line"></span>
+        </button>
+      </div>
+    </header>
+
     <main>
       <section class="hero-wrapper" id="TOP">
         <img
@@ -220,25 +249,23 @@
               </div>
             </li>
             <li class="project-card">
-              <a class="project-link" href="#">
-                <img
-                  class="project-thumb"
-                  src="images/ai-agent-workflow-diagram.png"
-                />
-                <div class="project-body">
-                  <h3 class="project-title">AI Webライティングエージェント</h3>
-                  <p class="project-text">
-                    Claude
-                    Codeを司令塔とした記事制作のマルチエージェント環境。調査・執筆・校正の役割を分離し、記事制作工程の効率化を目指して構築中。
-                  </p>
-                  <div class="project-footer">
-                    <ul class="project-tags">
-                      <li>Claude Code</li>
-                    </ul>
-                    <span class="project-arrow" aria-hidden="true">→</span>
-                  </div>
+              <img
+                class="project-thumb"
+                src="images/ai-agent-workflow-diagram.png"
+              />
+              <div class="project-body">
+                <h3 class="project-title">AI Webライティングエージェント</h3>
+                <p class="project-text">
+                  Claude
+                  Codeを司令塔とした記事制作のマルチエージェント環境。調査・執筆・校正の役割を分離し、記事制作工程の効率化を目指して構築中。
+                </p>
+                <div class="project-footer">
+                  <ul class="project-tags">
+                    <li>Claude Code</li>
+                  </ul>
                 </div>
-              </a>
+              </div>
+              <!-- </a> -->
             </li>
             <li class="project-card">
               <a
@@ -312,7 +339,10 @@
               <div class="about-info">
                 <p class="about-name">ぐりぺん</p>
                 <p class="about-text">
-                  管理栄養士として培った専門知識と現場経験を活かし、Webの技術を通じて、人や現場の課題を解決できるエンジニアを目指しています。
+                  管理栄養士として培った現場経験を活かし、Webの技術を通じて、人や現場の課題を解決できるエンジニアを目指しています。
+                </p>
+                <p class="about-text">
+                  現在は、バックエンドからフロントエンドまで幅広く学習し、Webアプリケーションの開発やWebサイトの制作、生成AIを活用した業務の効率化などに取り組んでいます。
                 </p>
               </div>
             </div>
@@ -347,5 +377,25 @@
         </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <nav class="footer-nav" aria-label="フッターメニュー">
+            <a href="#SKILLS">Skills</a>
+            <a href="#PROJECTS">Projects</a>
+            <a href="#ABOUT">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <small class="footer-copyright">&copy; 2026</small>
+          <a class="footer-pagetop" href="#TOP">
+            ページトップへ
+            <span class="footer-pagetop-arrow" aria-hidden="true">↑</span>
+          </a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

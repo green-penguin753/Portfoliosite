@@ -17,11 +17,81 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 60px; /* メニューで移動したとき、見出しがヘッダーに隠れないようにする */
 }
 
 ::selection {
   color: var(--color-black);
   background: var(--color-mint);
+}
+
+/* ===== ヘッダー ===== */
+/* 画面上部に固定する（高さ60px。ヒーローの margin-top と合わせる） */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  height: 60px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(8px); /* 下を流れる内容を少しぼかす */
+}
+
+/* ロゴ（左）とメニュー（右）を横に並べる */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* 葉のアイコン（左）と名前（右）を横に並べる */
+.header-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.header-logo-icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 32px;
+}
+
+.header-nav a {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* hover で文字を緑にし、下線を出す */
+.header-nav a:hover {
+  color: var(--color-green);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* ハンバーガーボタン：PC・タブレットでは表示しない */
+.menu-btn {
+  display: none;
 }
 
 .hero-wrapper {
@@ -376,20 +446,12 @@ html {
   color: var(--color-text-sub);
 }
 
-.about-details {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-  padding-left: 48px;
-  border-left: 1px solid var(--color-border); /* 左カラムとの区切り線 */
-  list-style: none;
-}
-
 /* アイコン（左）と内容（右）を横に並べる */
 .about-item {
   display: flex;
   align-items: flex-start;
   gap: 16px;
+  margin-top: 18px;
 }
 
 .about-icon {
@@ -408,6 +470,83 @@ html {
   font-size: 16px;
   line-height: 1.9;
   color: var(--color-text-sub);
+}
+
+.site-footer {
+  padding: 48px 0 24px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-green-pale);
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* メニューを画面の右に寄せる（タブレット・スマホで縦並びになっても右寄せのまま） */
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 28px;
+  margin-left: auto;
+}
+
+.footer-nav a {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: var(--color-green);
+}
+
+/* コピーライト（左）とページトップへ（右） */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: var(--color-text-sub);
+}
+
+.footer-pagetop {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-green);
+  text-decoration: none;
+}
+
+.footer-pagetop-arrow {
+  transition: transform 0.3s ease;
+}
+
+/* hover で矢印を上に動かす */
+.footer-pagetop:hover .footer-pagetop-arrow {
+  transform: translateY(-4px);
 }
 
 /* ===== タブレット ===== */
@@ -483,10 +622,91 @@ html {
     border-left: none;
     border-top: 1px solid var(--color-border);
   }
+
+  /* --- フッター --- */
+  /* 名前とメッセージの下にメニューを並べる */
+  .footer-top {
+    flex-direction: column;
+    gap: 24px;
+  }
 }
 
 /* ===== スマホ ===== */
 @media screen and (max-width: 500px) {
+  /* --- ヘッダー --- */
+  .header-container {
+    padding: 0 24px;
+  }
+
+  .header-logo {
+    font-size: 18px;
+  }
+
+  /* ハンバーガーボタン：3本線を縦に並べる */
+  .menu-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px; /* 指で押しやすい大きさにする */
+    height: 44px;
+    margin-right: -10px; /* 線の位置を右端の余白にそろえる */
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+  }
+
+  .menu-btn-line {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 999px;
+    background-color: var(--color-text);
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+  }
+
+  /* 開いているときは 3本線を ✕ にする */
+  .menu-btn.is-open .menu-btn-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-btn.is-open .menu-btn-line:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-btn.is-open .menu-btn-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* メニュー：ふだんは隠し、開いたらヘッダーの下に縦に並べる */
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    background-color: var(--color-green-pale); /* フッター・タグと同じ薄い緑 */
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 10px 22px rgba(63, 111, 45, 0.12);
+  }
+
+  .header-nav.is-open {
+    display: flex;
+  }
+
+  /* 各項目の区切りは白い線にする（薄い緑の上でも見えるように） */
+  .header-nav a {
+    padding: 16px 24px;
+    font-size: 16px;
+    border-top: 1px solid var(--color-white);
+  }
+
   /* --- ヒーロー --- */
   .hero-wrapper {
     padding: 48px 0 240px;
@@ -561,5 +781,14 @@ html {
   .about-avatar {
     width: 160px;
     height: 160px;
+  }
+
+  /* --- フッター --- */
+  .site-footer {
+    padding: 40px 0 20px;
+  }
+
+  .footer-container {
+    padding: 0 24px;
   }
 }
