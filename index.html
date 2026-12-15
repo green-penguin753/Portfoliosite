@@ -409,6 +409,8 @@
                 value="【ポートフォリオ】サイトからのお問い合わせ"
               />
               <input type="hidden" name="_template" value="table" />
+              <!-- reCAPTCHA を使うと _next が効かないため、オフにする -->
+              <input type="hidden" name="_captcha" value="false" />
               <input
                 type="hidden"
                 name="_next"
@@ -516,9 +518,6 @@
               </div>
 
               <div class="form-note">
-                <p>
-                  ※スパム防止のため、ロボットでないことを確認する画面（reCAPTCHA）が表示される場合があります。その際はチェックボックスをクリックしてください。
-                </p>
                 <p>
                   ※送信いただいた情報は、お問い合わせへの返信以外には使用しません。
                 </p>
