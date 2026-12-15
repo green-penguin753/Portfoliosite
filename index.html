@@ -31,6 +31,7 @@
           <a href="#SKILLS">Skills</a>
           <a href="#PROJECTS">Projects</a>
           <a href="#ABOUT">About</a>
+          <a href="#CONTACT">Contact</a>
         </nav>
 
         <!-- ハンバーガーボタン -->
@@ -376,6 +377,161 @@
           </div>
         </div>
       </section>
+
+      <section class="section" id="CONTACT" aria-labelledby="contact-title">
+        <div class="section-container">
+          <div class="section-header">
+            <img class="section-leaf" src="images/leaf.svg" alt="" />
+            <div>
+              <h2 class="section-title" id="contact-title">Contact</h2>
+              <p class="section-sub">お問い合わせ</p>
+            </div>
+          </div>
+
+          <div class="contact-content">
+            <div class="contact-intro">
+              <p class="contact-lead">
+                ポートフォリオをご覧いただき<br />ありがとうございます。
+              </p>
+              <p class="section-lead">
+                掲載内容や制作実績に関するご質問などがございましたら、こちらのフォームをご利用ください。
+              </p>
+            </div>
+
+            <form
+              class="contact-form"
+              action="https://formsubmit.co/26da692fbd7e67d34e55783529ec78be"
+              method="POST"
+            >
+              <input
+                type="hidden"
+                name="_subject"
+                value="【ポートフォリオ】サイトからのお問い合わせ"
+              />
+              <input type="hidden" name="_template" value="table" />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://green-penguin753.github.io/Portfoliosite/thanks.html"
+              />
+              <input
+                type="text"
+                name="_honey"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <div class="form-row">
+                <label for="f-name">
+                  お名前
+                  <span class="req">必須</span>
+                </label>
+                <input
+                  id="f-name"
+                  type="text"
+                  name="お名前"
+                  required
+                  placeholder="例：山田 太郎"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="f-company">
+                  会社名・団体名
+                  <span class="optional">任意</span>
+                </label>
+                <input
+                  id="f-company"
+                  type="text"
+                  name="会社名・団体名"
+                  placeholder="例：株式会社〇〇"
+                  autocomplete="organization"
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="f-email">
+                  メールアドレス
+                  <span class="req">必須</span>
+                </label>
+                <input
+                  id="f-email"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="例：name@example.com"
+                  autocomplete="email"
+                />
+              </div>
+
+              <fieldset class="form-row">
+                <legend>
+                  お問い合わせの種類
+                  <span class="req">必須</span>
+                </legend>
+                <div class="check-grid">
+                  <label class="check-chip">
+                    <input
+                      type="radio"
+                      name="お問い合わせの種類"
+                      value="採用・面談について"
+                      required
+                    />
+                    <span>採用・面談について</span></label
+                  >
+                  <label class="check-chip">
+                    <input
+                      type="radio"
+                      name="お問い合わせの種類"
+                      value="制作実績について"
+                    />
+                    <span>制作実績について</span>
+                  </label>
+                  <label class="check-chip">
+                    <input
+                      type="radio"
+                      name="お問い合わせの種類"
+                      value="その他"
+                    />
+                    <span>その他</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-row">
+                <label for="f-body">
+                  お問い合わせ内容
+                  <span class="req">必須</span>
+                </label>
+                <textarea
+                  id="f-body"
+                  name="お問い合わせ内容"
+                  rows="6"
+                  required
+                  placeholder="ご質問やご連絡の内容をご記入ください。"
+                >
+                </textarea>
+              </div>
+
+              <div class="form-note">
+                <p>
+                  ※スパム防止のため、ロボットでないことを確認する画面（reCAPTCHA）が表示される場合があります。その際はチェックボックスをクリックしてください。
+                </p>
+                <p>
+                  ※送信いただいた情報は、お問い合わせへの返信以外には使用しません。
+                </p>
+              </div>
+
+              <button class="contact-submit" type="submit">
+                この内容で送信する
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -385,6 +541,7 @@
             <a href="#SKILLS">Skills</a>
             <a href="#PROJECTS">Projects</a>
             <a href="#ABOUT">About</a>
+            <a href="#CONTACT">Contact</a>
           </nav>
         </div>
 
