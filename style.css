@@ -5,6 +5,7 @@
   --color-black: #000;
   --color-mint: #cfffd0; /* ヒーロー背景・選択範囲 */
   --color-cream: #f3f7ee; /* タブレット・スマホでの画像上端のなじませ色 */
+  --color-sage: #d6e6c8; /* About セクションの背景 */
   --color-green: #5b8f45; /* ボタン */
   --color-green-dark: #3f6f2d; /* ボタンのhover */
   --color-green-pale: #eef5e7; /* タグの背景 */
@@ -404,6 +405,11 @@ html {
 }
 
 /* ===== About Me ===== */
+/* セクション全体に薄い背景色をつけて、前後のセクションと区切る */
+.section-about {
+  background-color: var(--color-sage);
+}
+
 /* 左：プロフィール ／ 右：キャリアなど の2カラム */
 .about-content {
   display: grid;
