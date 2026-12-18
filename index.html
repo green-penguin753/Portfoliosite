@@ -397,23 +397,34 @@
 
             <form
               class="contact-form"
-              action="https://formsubmit.co/26da692fbd7e67d34e55783529ec78be"
+              action="https://api.web3forms.com/submit"
               method="POST"
             >
+              <!-- Web3Forms のアクセスキー（公開しても問題ない値） -->
               <input
                 type="hidden"
-                name="_subject"
+                name="access_key"
+                value="113befb1-8789-4b2d-be50-83de7e7787d6"
+              />
+              <input
+                type="hidden"
+                name="subject"
                 value="【ポートフォリオ】サイトからのお問い合わせ"
               />
-              <input type="hidden" name="_template" value="table" />
               <input
                 type="hidden"
-                name="_next"
-                value="https://green-penguin753.github.io/Portfoliosite/thanks.html"
+                name="from_name"
+                value="ポートフォリオサイト"
               />
               <input
-                type="text"
-                name="_honey"
+                type="hidden"
+                name="redirect"
+                value="https://green-penguin753.github.io/Portfoliosite/thanks.html"
+              />
+              <!-- スパム対策のハニーポット（人には見えない） -->
+              <input
+                type="checkbox"
+                name="botcheck"
                 style="display: none"
                 tabindex="-1"
                 autocomplete="off"
@@ -508,14 +519,10 @@
                   rows="6"
                   required
                   placeholder="ご質問やご連絡の内容をご記入ください。"
-                >
-                </textarea>
+                ></textarea>
               </div>
 
               <div class="form-note">
-                <p>
-                  ※スパム防止のため、ロボットでないことを確認する画面（reCAPTCHA）が表示される場合があります。その際はチェックボックスをクリックしてください。
-                </p>
                 <p>
                   ※送信いただいた情報は、お問い合わせへの返信以外には使用しません。
                 </p>
