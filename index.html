@@ -1,293 +1,559 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
-    <title>ぐりぺん/ポートフォリオ</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ぐりぺん|ポートフォリオ</title>
+    <link rel="icon" href="images/leaf.svg" type="image/svg+xml" />
+    <meta
+      name="description"
+      content="ぐりぺんのポートフォリオサイトです。制作実績や技術スタックをご紹介します。"
+    />
     <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
     <script src="index.js" defer></script>
   </head>
   <body>
-    <header>
+    <header class="site-header">
       <div class="header-container">
-        <nav class="header-nav" id="header-nav">
-          <ul>
-            <li class="hover-border">
-              <a href="#TOP">Top</a>
-            </li>
-            <li class="hover-border">
-              <a href="#SKILLS">Skills</a>
-            </li>
-          </ul>
+        <a class="header-logo" href="#TOP">
+          <img class="header-logo-icon" src="images/leaf.svg" alt="" />
+          ぐりぺん
+        </a>
+
+        <nav class="header-nav" id="header-nav" aria-label="メインメニュー">
+          <a href="#SKILLS">Skills</a>
+          <a href="#PROJECTS">Projects</a>
+          <a href="#ABOUT">About</a>
+          <a href="#CONTACT">Contact</a>
         </nav>
-        <div class="hamburger-menu">
-          <div class="menu-button" id="menu-btn">
-            <span></span>
-          </div>
-          <nav class="hamburger-nav" id="hamburger-nav">
-            <ul>
-              <li class="hover-border">
-                <a href="#TOP">Top</a>
-              </li>
-              <li class="hover-border">
-                <a href="#SKILLS">Skills</a>
-              </li>
-            </ul>
-          </nav>
-        </div>
+
+        <!-- ハンバーガーボタン -->
+        <button
+          class="menu-btn"
+          type="button"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="header-nav"
+        >
+          <span class="menu-btn-line"></span>
+          <span class="menu-btn-line"></span>
+          <span class="menu-btn-line"></span>
+        </button>
       </div>
     </header>
+
     <main>
-      <section class="top-wrapper" id="TOP">
-        <div class="top-container">
-          <p>Guripen</p>
+      <section class="hero-wrapper" id="TOP">
+        <img
+          class="hero-bg"
+          src="images/woman-working.webp"
+          alt="働くペンギンのイラスト"
+          width="1774"
+          height="887"
+        />
+        <div class="hero-container">
+          <h1 class="hero-title">
+            食と健康を支える仕事から、<br />システムで支える仕事へ。
+          </h1>
+          <p class="hero-lead">
+            これまでの実務で培った知識と現場経験を活かし、<br />
+            使う人の視点を大切にしたWeb制作・システム開発に取り組んでいます。
+          </p>
+
+          <a href="#PROJECTS" class="hero-btn">
+            制作実績を見る
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
       </section>
-      <section class="profiles">
-        <div class="profiles-container">
-          <div class="balloon">
-            <p>
-              こんにちは！<br />
-              仕事と育児を両立しながら、<br />
-              隙間時間にWebエンジニア研修へ挑戦しています。
-            </p>
+      <section class="section" id="SKILLS">
+        <div class="section-container">
+          <div class="section-header">
+            <img class="section-leaf" src="images/leaf.svg" alt="" />
+            <div>
+              <h2 class="section-title">Skills</h2>
+              <p class="section-sub">使用技術</p>
+            </div>
           </div>
-          <img src="images/green_penguin.png" />
+
+          <ul class="skills-list">
+            <li class="skill-card">
+              <h3 class="skill-card-title">
+                <img class="skill-icon" src="images/icon-frontend.svg" alt="" />
+                Frontend
+              </h3>
+              <ul class="skill-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Vue</li>
+              </ul>
+            </li>
+
+            <li class="skill-card">
+              <h3 class="skill-card-title">
+                <img class="skill-icon" src="images/icon-backend.svg" alt="" />
+                Backend
+              </h3>
+              <ul class="skill-tags">
+                <li>PHP</li>
+                <li>Laravel</li>
+              </ul>
+            </li>
+
+            <li class="skill-card">
+              <h3 class="skill-card-title">
+                <img class="skill-icon" src="images/icon-database.svg" alt="" />
+                Database
+              </h3>
+              <ul class="skill-tags">
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </li>
+
+            <li class="skill-card">
+              <h3 class="skill-card-title">
+                <img class="skill-icon" src="images/icon-tools.svg" alt="" />
+                Tools / Others
+              </h3>
+              <ul class="skill-tags">
+                <li>Git / GitHub</li>
+                <li>Docker</li>
+                <li>Slack</li>
+                <li>Notion</li>
+              </ul>
+            </li>
+          </ul>
         </div>
       </section>
-      <div class="big-bg">
-        <section class="skill" id="SKILLS">
-          <div class="skillset-wrapper">
-            <h1>スキルセット</h1>
-            <div class="language-container">
-              <div class="language-item content-item html-item">
-                <a href="#JS">HTML/CSS</a>
-              </div>
-              <div class="content-item language-item js-item">
-                <a href="#JS">JavaScript</a>
-              </div>
-              <div class="content-item language-item php-item">
-                <a href="#PHP">PHP</a>
-              </div>
-              <div class="content-item language-item DB-item">
-                <a href="#SQL">SQL</a>
-              </div>
-            </div>
-            <div class="framework-container">
-              <div class="framework-item content-item">
-                <a href="#PHP">Laravel</a>
-              </div>
-              <div class="framework-item content-item">
-                <a href="#JS">React</a>
-              </div>
-              <div class="framework-item content-item">
-                <a href="#JS">jQuery</a>
-              </div>
-            </div>
-            <div class="tools-container">
-              <div class="tools-item">
-                <a href="#SQL">MySQL </a>
-              </div>
-              <div class="tools-item">
-                <a href="#LINUX">Linux</a>
-              </div>
-              <div class="tools-item">
-                <a href="#Git">Git/GitHub</a>
-              </div>
-              <div class="tools-item">
-                <a href="#DOCKER">Docker</a>
-              </div>
-              <div class="tools-item">
-                <a href="#SLACK">Slack</a>
-              </div>
-              <div class="tools-item">
-                <a href="#FIGMA">Figma </a>
-              </div>
-              <div class="tools-item">
-                <a href="#CANVA">Canva</a>
-              </div>
-              <div class="tools-item">
-                <a href="#NOTION">Notion </a>
-              </div>
+
+      <section class="section" id="PROJECTS">
+        <div class="section-container">
+          <div class="section-header">
+            <img class="section-leaf" src="images/leaf.svg" alt="" />
+            <div>
+              <h2 class="section-title">Projects</h2>
+              <p class="section-sub">制作実績</p>
             </div>
           </div>
-          <div class="skill-details-wrapper">
-            <div class="skill-details-container fadein" id="JS">
-              <h2>HTML/CSS/JavaScript</h2>
-              <h3>HTML/CSS/JavaScript</h3>
-              <ul>
-                <li>企業ホームページの模写</li>
-                <li>モーダルウィンドウ</li>
-              </ul>
-              <h3>React</h3>
-              <ul>
-                <li>三目並べゲーム</li>
-              </ul>
-              <h3>jQuery</h3>
-              <ul>
-                <li>jQuery課題</li>
-              </ul>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-JavaScript.git"
-                  class="skill-link"
-                >
-                  <span>JavaScript/jQueryのコードを見る</span>
-                </a>
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-React.git"
-                  class="skill-link"
-                >
-                  <span>Reactのコードを見る</span>
-                </a>
+
+          <ul class="projects-list">
+            <li class="project-card">
+              <!-- リンク先が3つあるので、カード全体ではなく文言をリンクにする -->
+              <div class="project-link">
+                <img
+                  class="project-thumb"
+                  src="images/yorozuya-LP.png"
+                  alt="実案件ランディングページのイメージ"
+                />
+                <div class="project-body">
+                  <h3 class="project-title">ランディングページ制作</h3>
+                  <p class="project-text">
+                    実案件および架空サイトのランディングページを制作。デザインからコーディング、デプロイ、保守まで対応。
+                  </p>
+                  <div class="project-sublinks">
+                    <a
+                      class="project-sublink"
+                      href="https://yorozuya-reform-lp.yorozuya-reform.workers.dev/"
+                      target="_blank"
+                      rel="noopener"
+                      >実案件はこちら<span
+                        class="project-sublink-arrow"
+                        aria-hidden="true"
+                        >→</span
+                      ></a
+                    >
+                    <a
+                      class="project-sublink"
+                      href="https://rabbitcafe-demo.pages.dev/"
+                      target="_blank"
+                      rel="noopener"
+                      >架空①はこちら<span
+                        class="project-sublink-arrow"
+                        aria-hidden="true"
+                        >→</span
+                      ></a
+                    >
+                    <a
+                      class="project-sublink"
+                      href="https://humburgershop-demo.pages.dev/"
+                      target="_blank"
+                      rel="noopener"
+                      >架空②はこちら<span
+                        class="project-sublink-arrow"
+                        aria-hidden="true"
+                        >→</span
+                      ></a
+                    >
+                  </div>
+                  <ul class="project-tags project-tags--top">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Claude Code</li>
+                  </ul>
+                </div>
               </div>
-            </div>
-            <div class="skill-details-container" id="PHP">
-              <h2>PHP</h2>
-              <h3>PHP</h3>
-              <ul>
-                <li>数字ピラミッド（forループ）</li>
-                <li>アルゴリズム</li>
-                <li>PDO接続</li>
-              </ul>
-              <h3>Laravel</h3>
-              <ul>
-                <li>Todoリスト</li>
-              </ul>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-PHP.git"
-                  class="skill-link"
-                >
-                  <span>PHPのコードを見る</span>
-                </a>
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Laravel.git"
-                  class="skill-link"
-                >
-                  <span>Laravelコードを見る</span>
-                </a>
+            </li>
+            <li class="project-card">
+              <a
+                class="project-link"
+                href="https://github.com/green-penguin753/Portfolio-Laravel"
+              >
+                <img
+                  class="project-thumb"
+                  src="images/laravel-todo.webp"
+                  alt="Laravel Todoリストの画面"
+                />
+                <div class="project-body">
+                  <h3 class="project-title">Laravel Todoリスト</h3>
+                  <p class="project-text">
+                    LaravelとMySQLを使用したタスク管理Webアプリケーション。タスクの登録・編集・削除機能を実装。
+                  </p>
+                  <div class="project-footer">
+                    <ul class="project-tags">
+                      <li>Laravel</li>
+                      <li>MySQL</li>
+                    </ul>
+                    <span class="project-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+
+            <li class="project-card">
+              <a
+                class="project-link"
+                href="https://github.com/green-penguin753/Portfolio-JavaScript"
+              >
+                <img class="project-thumb" src="images/tic-tac-toe.webp" />
+                <div class="project-body">
+                  <h3 class="project-title">React 三目並べ</h3>
+                  <p class="project-text">
+                    Reactを使用した三目並べゲーム。コンポーネントを用いたUIの構築を実践。
+                  </p>
+                  <div class="project-footer">
+                    <ul class="project-tags">
+                      <li>React</li>
+                    </ul>
+                    <span class="project-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+
+            <li class="project-card">
+              <img
+                class="project-thumb"
+                src="images/ai-agent-workflow-diagram.png"
+              />
+              <div class="project-body">
+                <h3 class="project-title">AI Webライティングエージェント</h3>
+                <p class="project-text">
+                  Claude
+                  Codeを司令塔とした記事制作のマルチエージェント環境。調査・執筆・校正の役割を分離し、記事制作工程の効率化を目指して構築中。
+                </p>
+                <div class="project-footer">
+                  <ul class="project-tags">
+                    <li>Claude Code</li>
+                  </ul>
+                </div>
               </div>
-            </div>
-            <div class="skill-details-container" id="SQL">
-              <h2>SQL</h2>
-              <h3>MySQL</h3>
-              <p>
-                MySQLを使用して、サッカー選手の成績やチームごとの試合結果を抽出しました。<br />
-              </p>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-SQL.git"
-                  class="skill-link"
-                >
-                  <span>SQLのコードを見る</span>
-                </a>
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Article.git"
-                  class="skill-link"
-                >
-                  <span>記事を見る</span>
-                </a>
-              </div>
-            </div>
-            <div class="skill-details-container" id="LINUX">
-              <h2>Linux</h2>
-              <p>VirtualBox 上に AlmaLinux を構築しました。</p>
-              <ul>
-                <li>ユーザー管理・権限設定を含む基本的なサーバー管理を実施</li>
-                <li>シェルコマンド操作や簡単なシェルスクリプトを作成・実行</li>
-              </ul>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Article.git"
-                  class="skill-link"
-                >
-                  <span>記事を見る</span>
-                </a>
-              </div>
-            </div>
-            <div class="skill-details-container" id="Git">
-              <h2>Git/GitHub</h2>
-              <h3>GitHub</h3>
-              <p>GitHubを使用し、研修の課題提出をしています。</p>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Article.git"
-                  class="skill-link"
-                >
-                  <span>記事を見る</span>
-                </a>
-              </div>
-            </div>
-            <div class="skill-details-container" id="DOCKER">
-              <h2>Docker</h2>
-              <p>Dockerを使用し、PHP・Laravel・React環境の構築を行いました。</p>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Article.git"
-                  class="skill-link"
-                >
-                  <span>記事を見る</span>
-                </a>
-              </div>
-            </div>
-            <div class="skill-details-container" id="SLACK">
-              <h2>Slack</h2>
-              <p>Slackを使用し、研修の課題提出や質問をしています。</p>
-            </div>
-            <div class="skill-details-container" id="FIGMA">
-              <h2>Figma</h2>
-              <p>
-                Figmaを使用し、Webアプリ設計のワイヤーフレームを作成しました。
-              </p>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-nursery-app.git"
-                  class="skill-link"
-                >
-                  <span>設計書を見る</span>
-                </a>
-              </div>
-            </div>
-            <div class="skill-details-container" id="CANVA">
-              <h2>Canva</h2>
-              <p>Canvaを使用し、記事の図解を作成しました。</p>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Article.git"
-                  class="skill-link"
-                >
-                  <span>記事を見る</span>
-                </a>
-              </div>
-            </div>
-            <div class="skill-details-container" id="NOTION">
-              <h2>Notion</h2>
-              <p>
-                Notionのデータベース機能を使用し、研修のノートを管理しています。
-              </p>
-            </div>
-            <div class="skill-details-container">
-              <h2>OTHERS</h2>
-              <ul>
-                <li>Web技術について</li>
-                <li>セキュリティについて</li>
-                <li>オブジェクト指向について</li>
-                <li>データベースについて</li>
-              </ul>
-              <div class="skill-links">
-                <a
-                  href="https://github.com/green-penguin753/Portfolio-Article.git"
-                  class="skill-link"
-                >
-                  <span>記事を見る</span>
-                </a>
-              </div>
+              <!-- </a> -->
+            </li>
+            <li class="project-card">
+              <a
+                class="project-link"
+                href="https://github.com/green-penguin753/Portfolio-PHP"
+              >
+                <img class="project-thumb" src="images/php-algo-pdo.png" />
+                <div class="project-body">
+                  <h3 class="project-title">
+                    PHP アルゴリズム・データベース接続
+                  </h3>
+                  <p class="project-text">
+                    PHPによるアルゴリズムの実装と、PDOを用いたデータベース接続の学習。
+                  </p>
+                  <div class="project-footer">
+                    <ul class="project-tags">
+                      <li>PHP</li>
+                    </ul>
+                    <span class="project-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="project-card">
+              <a
+                class="project-link"
+                href="https://github.com/green-penguin753/Portfolio-JavaScript"
+              >
+                <img class="project-thumb" src="images/modal-window.webp" />
+                <div class="project-body">
+                  <h3 class="project-title">JavaScript モーダルウィンドウ</h3>
+                  <p class="project-text">
+                    JavaScriptを使用したモーダルウィンドウの実装。ユーザー操作に応じたUIの表示制御を学習。
+                  </p>
+                  <div class="project-footer">
+                    <ul class="project-tags">
+                      <li>JavaScript</li>
+                    </ul>
+                    <span class="project-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-about" id="ABOUT">
+        <div class="section-container">
+          <div class="section-header">
+            <img class="section-leaf" src="images/leaf.svg" alt="" />
+            <div>
+              <h2 class="section-title">About</h2>
+              <p class="section-sub">私について</p>
             </div>
           </div>
-        </section>
-      </div>
+
+          <div class="about-content">
+            <div class="about-profile">
+              <img
+                class="about-avatar"
+                src="images/profile-icon.png"
+                alt="プロフィールアイコン"
+              />
+              <div class="about-info">
+                <p class="about-name">ぐりぺん</p>
+                <p class="about-text">
+                  管理栄養士として培った現場経験を活かし、Webの技術を通じて、人や現場の課題を解決できるエンジニアを目指しています。
+                </p>
+                <p class="about-text">
+                  現在は、バックエンドからフロントエンドまで幅広く学習し、Webアプリケーションの開発やWebサイトの制作、生成AIを活用した業務の効率化などに取り組んでいます。
+                </p>
+              </div>
+            </div>
+
+            <ul class="about-details">
+              <li class="about-item">
+                <img class="about-icon" src="images/icon-career.svg" alt="" />
+                <div>
+                  <h3 class="about-item-title">これまでのキャリア</h3>
+                  <p class="about-item-text">
+                    管理栄養士(介護施設) <br />
+                    → 営業事務 (建築業)<br />
+                    → 管理栄養士(食品工場/学校給食) & エンジニア研修 <br />
+                    → Webエンジニア
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <img class="about-icon" src="images/icon-code.svg" alt="" />
+                <div>
+                  <h3 class="about-item-title">エンジニアを目指した理由</h3>
+                  <p class="about-item-text">
+                    パソコンを使った仕事への関心をきっかけに、プログラミングの学習を始めました。<br />
+                    学ぶうちに、仕組みを理解し、知識がつながっていく面白さに魅力を感じるようになりました。<br />
+                    知的好奇心を満たせること、そして将来の働き方やキャリアの選択肢を広げられることが、目指した理由です。
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="CONTACT" aria-labelledby="contact-title">
+        <div class="section-container">
+          <div class="section-header">
+            <img class="section-leaf" src="images/leaf.svg" alt="" />
+            <div>
+              <h2 class="section-title" id="contact-title">Contact</h2>
+              <p class="section-sub">お問い合わせ</p>
+            </div>
+          </div>
+
+          <div class="contact-content">
+            <div class="contact-intro">
+              <p class="contact-lead">
+                ポートフォリオをご覧いただき<br />ありがとうございます。
+              </p>
+              <p class="section-lead">
+                掲載内容や制作実績に関するご質問などがございましたら、こちらのフォームをご利用ください。
+              </p>
+            </div>
+
+            <form
+              class="contact-form"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+            >
+              <input
+                type="hidden"
+                name="access_key"
+                value="113befb1-8789-4b2d-be50-83de7e7787d6"
+              />
+              <input
+                type="hidden"
+                name="subject"
+                value="【ポートフォリオ】サイトからのお問い合わせ"
+              />
+              <input
+                type="hidden"
+                name="from_name"
+                value="ポートフォリオサイト"
+              />
+              <input
+                type="hidden"
+                name="redirect"
+                value="https://green-penguin753.github.io/Portfoliosite/thanks.html"
+              />
+              <input
+                type="checkbox"
+                name="botcheck"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <div class="form-row">
+                <label for="f-name">
+                  お名前
+                  <span class="req">必須</span>
+                </label>
+                <input
+                  id="f-name"
+                  type="text"
+                  name="お名前"
+                  required
+                  placeholder="例：山田 太郎"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="f-company">
+                  会社名・団体名
+                  <span class="optional">任意</span>
+                </label>
+                <input
+                  id="f-company"
+                  type="text"
+                  name="会社名・団体名"
+                  placeholder="例：株式会社〇〇"
+                  autocomplete="organization"
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="f-email">
+                  メールアドレス
+                  <span class="req">必須</span>
+                </label>
+                <input
+                  id="f-email"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="例：name@example.com"
+                  autocomplete="email"
+                />
+              </div>
+
+              <fieldset class="form-row">
+                <legend>
+                  お問い合わせの種類
+                  <span class="req">必須</span>
+                </legend>
+                <div class="check-grid">
+                  <label class="check-chip">
+                    <input
+                      type="radio"
+                      name="お問い合わせの種類"
+                      value="面談について"
+                      required
+                    />
+                    <span>面談について</span></label
+                  >
+                  <label class="check-chip">
+                    <input
+                      type="radio"
+                      name="お問い合わせの種類"
+                      value="制作実績について"
+                    />
+                    <span>制作実績について</span>
+                  </label>
+                  <label class="check-chip">
+                    <input
+                      type="radio"
+                      name="お問い合わせの種類"
+                      value="その他"
+                    />
+                    <span>その他</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-row">
+                <label for="f-body">
+                  お問い合わせ内容
+                  <span class="req">必須</span>
+                </label>
+                <textarea
+                  id="f-body"
+                  name="お問い合わせ内容"
+                  rows="6"
+                  required
+                  placeholder="ご質問やご連絡の内容をご記入ください。"
+                ></textarea>
+              </div>
+
+              <div class="form-note">
+                <p>
+                  ※送信いただいた情報は、お問い合わせへの返信以外には使用しません。
+                </p>
+              </div>
+
+              <button class="contact-submit" type="submit">
+                この内容で送信する
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <nav class="footer-nav" aria-label="フッターメニュー">
+            <a href="#SKILLS">Skills</a>
+            <a href="#PROJECTS">Projects</a>
+            <a href="#ABOUT">About</a>
+            <a href="#CONTACT">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <a class="footer-pagetop" href="#TOP">
+            ページトップへ
+            <span class="footer-pagetop-arrow" aria-hidden="true">↑</span>
+          </a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
